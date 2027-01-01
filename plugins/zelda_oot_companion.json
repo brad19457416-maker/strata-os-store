@@ -1,0 +1,18 @@
+{
+  "id": "zelda_oot_companion",
+  "name": "塞尔达·时之笛 副屏速查卡",
+  "subtitle": "陶笛乐曲指令 / 神殿路线 / 关键道具",
+  "matchPlatforms": ["3DS", "N64", "GC"],
+  "matchKeywords": ["时之笛", "Ocarina", "Zelda"],
+  "filterTags": ["乐曲", "神殿", "道具"],
+  "rows": [
+    { "title": "塞尔达摇篮曲", "badge": "L→U→R", "detail": "王室徽章解谜、开启海拉尔城/神殿机关与修复告示牌", "tags": ["乐曲"] },
+    { "title": "艾波娜之歌", "badge": "U→L→R", "detail": "召唤小马艾波娜，并对奶牛演奏获得免费隆隆牛奶", "tags": ["乐曲"] },
+    { "title": "萨莉亚之歌", "badge": "D→R→L", "detail": "与萨莉亚/娜薇对话，迷失森林开启戈隆族剧情", "tags": ["乐曲"] },
+    { "title": "太阳之歌", "badge": "R→D→U", "detail": "自由切换昼夜，定身木乃伊(ReDead)并获取宝箱", "tags": ["乐曲"] },
+    { "title": "时间之歌", "badge": "R→A→D", "detail": "显现/隐藏时间方块，打开时间之门", "tags": ["乐曲"] },
+    { "title": "风暴之歌", "badge": "A→D→U", "detail": "召唤雷雨，开启井底与秘密洞穴入口", "tags": ["乐曲"] },
+    { "title": "森林→火→水→暗→魂", "badge": "神殿顺序", "detail": "成年期推荐主线顺序；水神殿建议先拿蓝色长袍与铁靴", "tags": ["神殿"] },
+    { "title": "大妖精剑 / 戈隆巨剑", "badge": "强力武器", "detail": "成年期完成交易链获取不可损坏的顶级双手剑", "tags": ["道具"] }
+  ]
+}

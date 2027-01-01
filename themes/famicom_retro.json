@@ -1,0 +1,15 @@
+{
+  "id": "famicom_retro",
+  "name": "红白机经典",
+  "description": "致敬 80 年代主机美学，暖绯红强调色配 8-bit 清脆音效",
+  "accentHex": "#EF4444",
+  "material": "DEEP_SLATE",
+  "cardCornerDp": 10,
+  "focusStyle": "CLEAN_WHITE",
+  "soundPack": "RETRO_8BIT",
+  "joystickRgbHex": "#EF4444",
+  "syncJoystickRgb": true,
+  "clockStyle": "MINIMAL",
+  "defaultTopDim": 0.46,
+  "defaultBottomDim": 0.55
+}

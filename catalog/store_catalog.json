@@ -225,6 +225,71 @@
       "changelog": "提供 18 属性克制/免疫/抵抗速查表，游玩 NDS/3DS/GBA 宝可梦时副屏即看。",
       "badge": "L4 插件",
       "license": "CC0"
+    },
+    {
+      "id": "theme_strata_obsidian",
+      "name": "极夜冰川 (Obsidian)",
+      "subtitle": "StrataOS 默认极简暗夜风，冰蓝强调色配纯黑 OLED 深度",
+      "category": "THEMES",
+      "kind": "THEME_JSON",
+      "directUrl": "https://raw.githubusercontent.com/brad19457416-maker/strata-os-store/main/themes/strata_obsidian.json",
+      "targetFileName": "strata_obsidian.json",
+      "latestVersion": "1.0.0",
+      "changelog": "官方默认 6 维主题：冰蓝微光描边、极简清脆音效与双摇杆 RGB 联动。",
+      "badge": "官方主题",
+      "license": "CC0"
+    },
+    {
+      "id": "theme_famicom_retro",
+      "name": "红白机经典 (Famicom)",
+      "subtitle": "暖绯红配色 + 复古 8-bit 音效 + 硬朗 10dp 圆角",
+      "category": "THEMES",
+      "kind": "THEME_JSON",
+      "directUrl": "https://raw.githubusercontent.com/brad19457416-maker/strata-os-store/main/themes/famicom_retro.json",
+      "targetFileName": "famicom_retro.json",
+      "latestVersion": "1.0.0",
+      "changelog": "致敬 80 年代红白机工业美学，纯净白框聚焦与红光摇杆氛围。",
+      "badge": "复古主题",
+      "license": "CC0"
+    },
+    {
+      "id": "theme_cyber_tokyo",
+      "name": "赛博东京 (Cyber Neon)",
+      "subtitle": "霓虹紫线框材质 + 呼吸脉冲焦点框，动图壁纸绝配",
+      "category": "THEMES",
+      "kind": "THEME_JSON",
+      "directUrl": "https://raw.githubusercontent.com/brad19457416-maker/strata-os-store/main/themes/cyber_tokyo.json",
+      "targetFileName": "cyber_tokyo.json",
+      "latestVersion": "1.0.0",
+      "changelog": "低暗化通透背景压层，配合循环动图/视频壁纸营造赛博夜城氛围。",
+      "badge": "霓虹主题",
+      "license": "CC0"
+    },
+    {
+      "id": "theme_cobalt_oled",
+      "name": "深海主机 (Cobalt)",
+      "subtitle": "半透毛玻璃质感 + 沉稳低音提示音 + 大圆角现代风",
+      "category": "THEMES",
+      "kind": "THEME_JSON",
+      "directUrl": "https://raw.githubusercontent.com/brad19457416-maker/strata-os-store/main/themes/cobalt_oled.json",
+      "targetFileName": "cobalt_oled.json",
+      "latestVersion": "1.0.0",
+      "changelog": "次世代主机 UI 质感调校，兼顾高清静态壁纸通透感与字体锐度。",
+      "badge": "主机主题",
+      "license": "CC0"
+    },
+    {
+      "id": "theme_pure_stealth",
+      "name": "纯黑护屏 (Stealth)",
+      "subtitle": "暗银无框放大聚焦，极致 OLED 省电与夜玩护眼",
+      "category": "THEMES",
+      "kind": "THEME_JSON",
+      "directUrl": "https://raw.githubusercontent.com/brad19457416-maker/strata-os-store/main/themes/pure_stealth.json",
+      "targetFileName": "pure_stealth.json",
+      "latestVersion": "1.0.0",
+      "changelog": "降低亮度压层并默认解绑高饱和 RGB，夜间床头游玩柔和不刺眼。",
+      "badge": "护眼主题",
+      "license": "CC0"
     }
   ]
 }

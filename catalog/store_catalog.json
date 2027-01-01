@@ -12,6 +12,7 @@
       "repoSlug": "azahar-emu/azahar",
       "apkAssetKeyword": "android-googleplay",
       "latestVersion": "2127.1.1",
+      "changelog": "优化 Android 双屏渲染稳定性，修复部分游戏 Vulkan 着色器编译卡顿与退出异常。",
       "badge": "双屏原生",
       "license": "GPL-2.0"
     },
@@ -25,6 +26,7 @@
       "repoSlug": "SapphireRhodonite/melonDS-android",
       "apkAssetKeyword": "release",
       "latestVersion": "0.8.1",
+      "changelog": "增强双屏布局预设与自定义副屏比例，改进触控响应和音频低延迟输出。",
       "badge": "双屏原生",
       "license": "GPL-3.0"
     },
@@ -38,6 +40,7 @@
       "repoSlug": "mkaflowski/PPSSPP-Duo",
       "apkAssetKeyword": "ppsspp",
       "latestVersion": "0.14.0",
+      "changelog": "改善 Thor 副屏捷径面板与快存快读交互，提升高分辨率渲染帧率稳定性。",
       "badge": "Thor 专属",
       "license": "GPL-2.0"
     },
@@ -51,6 +54,7 @@
       "repoSlug": "ARMSX2/ARMSX2",
       "apkAssetKeyword": "arm64",
       "latestVersion": "3.1",
+      "changelog": "优化原生 ARM64 JIT 与大内存调度，改善多款 PS2 3D 大作的兼容性与音画同步。",
       "badge": "现代 PS2",
       "license": "GPL-3.0"
     },
@@ -64,6 +68,7 @@
       "repoSlug": "dolphin-emu/dolphin",
       "apkAssetKeyword": "android",
       "latestVersion": "2612",
+      "changelog": "更新 Vulkan 后端与 Adreno 着色器缓存机制，降低 Wii 体感映射与加载卡顿。",
       "badge": "官方稳定",
       "license": "GPL-2.0"
     },
@@ -77,6 +82,7 @@
       "repoSlug": "Vita3K/Vita3K-Android",
       "apkAssetKeyword": "release",
       "latestVersion": "12",
+      "changelog": "提升 Turnip 驱动下 PSV 渲染兼容性，修复部分日系 RPG 过场贴图闪烁。",
       "badge": "Vita 引擎",
       "license": "GPL-2.0"
     },
@@ -90,6 +96,7 @@
       "apkAssetKeyword": "turnip",
       "targetFileName": "turnip_k11mch1_latest.zip",
       "latestVersion": "25.1",
+      "changelog": "同步最新 Mesa Vulkan 扩展，重点修复 Adreno 740 在 3DS/Switch/PSV 中的贴图异常。",
       "badge": "8G2 推荐",
       "license": "MIT"
     },
@@ -103,6 +110,7 @@
       "apkAssetKeyword": "purple",
       "targetFileName": "purple_turnip_latest.zip",
       "latestVersion": "T20",
+      "changelog": "针对 A7xx 管线与内存屏障做激进调优，支持在驱动目录中与官方 Turnip 多版共存切换。",
       "badge": "性能调优",
       "license": "MIT"
     },
@@ -116,6 +124,7 @@
       "repoSlug": "kiloiam/Artemis-Dual-Screen",
       "apkAssetKeyword": "nonRoot",
       "latestVersion": "20.2.20",
+      "changelog": "增强双屏独立编码与副屏桌面互换稳定性，降低 120Hz 无线串流延迟抖动。",
       "badge": "PC 串流",
       "license": "GPL-3.0"
     },
@@ -129,6 +138,7 @@
       "repoSlug": "phobos665/chiaki-Thor",
       "apkAssetKeyword": "android",
       "latestVersion": "0.0.3",
+      "changelog": "适配 Thor 下屏触控板与 PS 快捷键映射，优化 PS5 局域网唤醒和音画缓冲。",
       "badge": "PS5 串流",
       "license": "AGPL-3.0"
     },
@@ -142,6 +152,7 @@
       "repoSlug": "OpenListTeam/OpenList-Mobile",
       "apkAssetKeyword": "arm64",
       "latestVersion": "4.2.9",
+      "changelog": "改善 Android 后台保活与 302 直链下载稳定性，兼容百度网盘与标准 WebDAV 挂载。",
       "badge": "云盘组件",
       "license": "AGPL-3.0"
     },
@@ -155,6 +166,7 @@
       "repoSlug": "RikkaApps/Shizuku",
       "apkAssetKeyword": "release",
       "latestVersion": "13.6.0",
+      "changelog": "改善 Android 13 无线调试服务发现稳定性，为 StrataOS 提供免 Root 硬件直控与静默装包。",
       "badge": "系统底座",
       "license": "Apache-2.0"
     },
@@ -168,6 +180,7 @@
       "repoSlug": "Waterdish/Shipwright-Android",
       "apkAssetKeyword": "android",
       "latestVersion": "8.0.6",
+      "changelog": "支持原生宽屏、60/120fps 插帧与手柄直映射，仅含开源运行引擎不含任何 ROM。",
       "badge": "开源空壳",
       "license": "MIT",
       "requiresRomInfo": "合规空壳：仅含运行引擎，需自备正版 N64《时之笛》ROM 提取资源"
@@ -182,6 +195,7 @@
       "repoSlug": "Waterdish/2ship2harkinian-Android",
       "apkAssetKeyword": "android",
       "latestVersion": "1.1.2",
+      "changelog": "优化 Android 手柄映射、存档目录管理与宽屏 HUD 缩放，流畅体验原生重编译版本。",
       "badge": "开源空壳",
       "license": "MIT",
       "requiresRomInfo": "合规空壳：需自备正版 N64《梅祖拉的假面》ROM 生成资源包"
@@ -195,6 +209,7 @@
       "directUrl": "https://raw.githubusercontent.com/brad19457416-maker/strata-os-store/main/plugins/zelda_oot_companion.json",
       "targetFileName": "zelda_oot_companion.json",
       "latestVersion": "1.0.0",
+      "changelog": "内置全 12 首陶笛乐曲按键图谱、迷宫顺序与关键装备位置速查。",
       "badge": "L4 插件",
       "license": "CC0"
     },
@@ -207,6 +222,7 @@
       "directUrl": "https://raw.githubusercontent.com/brad19457416-maker/strata-os-store/main/plugins/pokemon_type_chart.json",
       "targetFileName": "pokemon_type_chart.json",
       "latestVersion": "1.0.0",
+      "changelog": "提供 18 属性克制/免疫/抵抗速查表，游玩 NDS/3DS/GBA 宝可梦时副屏即看。",
       "badge": "L4 插件",
       "license": "CC0"
     }

@@ -1,0 +1,15 @@
+{
+  "id": "pure_stealth",
+  "name": "纯黑护屏",
+  "description": "极致 OLED 省电暗银配色，无框放大聚焦，夜玩不刺眼",
+  "accentHex": "#CBD5E1",
+  "material": "OLED_BLACK",
+  "cardCornerDp": 14,
+  "focusStyle": "PURE_SCALE",
+  "soundPack": "CONSOLE_DEEP",
+  "joystickRgbHex": "#334155",
+  "syncJoystickRgb": false,
+  "clockStyle": "HIDDEN",
+  "defaultTopDim": 0.65,
+  "defaultBottomDim": 0.72
+}

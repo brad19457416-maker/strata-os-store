@@ -1,0 +1,15 @@
+{
+  "id": "strata_obsidian",
+  "name": "极夜冰川",
+  "description": "StrataOS 默认极简暗夜风，冰蓝强调色配纯黑 OLED 深度",
+  "accentHex": "#56CCF2",
+  "material": "OLED_BLACK",
+  "cardCornerDp": 16,
+  "focusStyle": "GLOW_BORDER",
+  "soundPack": "MODERN",
+  "joystickRgbHex": "#56CCF2",
+  "syncJoystickRgb": true,
+  "clockStyle": "MINIMAL",
+  "defaultTopDim": 0.42,
+  "defaultBottomDim": 0.52
+}

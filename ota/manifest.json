@@ -1,0 +1,8 @@
+{
+  "versionCode": 17,
+  "versionName": "0.7.0-os3-store",
+  "releaseDate": "2027-01-01",
+  "changelog": "OS-3: Strata Store 开源合规商店（5 大分区 + Recomp Hub + Shizuku 静默装包与回退）",
+  "apkUrl": "https://github.com/brad19457416-maker/strata-os-store/releases/latest",
+  "sha256": ""
+}

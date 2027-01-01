@@ -1,0 +1,15 @@
+{
+  "id": "cobalt_oled",
+  "name": "深海主机",
+  "description": "次世代半透毛玻璃质感与沉稳低音提示，沉浸通透",
+  "accentHex": "#38BDF8",
+  "material": "GLASS",
+  "cardCornerDp": 18,
+  "focusStyle": "GLOW_BORDER",
+  "soundPack": "CONSOLE_DEEP",
+  "joystickRgbHex": "#0EA5E9",
+  "syncJoystickRgb": true,
+  "clockStyle": "MINIMAL",
+  "defaultTopDim": 0.38,
+  "defaultBottomDim": 0.48
+}

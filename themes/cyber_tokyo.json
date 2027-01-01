@@ -1,0 +1,15 @@
+{
+  "id": "cyber_tokyo",
+  "name": "赛博东京",
+  "description": "霓虹青紫线框与呼吸脉冲焦点框，适合搭配动图/视频壁纸",
+  "accentHex": "#C084FC",
+  "material": "NEON_WIRE",
+  "cardCornerDp": 8,
+  "focusStyle": "BREATHING",
+  "soundPack": "MODERN",
+  "joystickRgbHex": "#C084FC",
+  "syncJoystickRgb": true,
+  "clockStyle": "MINIMAL",
+  "defaultTopDim": 0.36,
+  "defaultBottomDim": 0.48
+}

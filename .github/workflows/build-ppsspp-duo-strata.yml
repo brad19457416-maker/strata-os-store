@@ -1,0 +1,58 @@
+name: Build PPSSPP Duo (Strata Thor Edition)
+
+on:
+  workflow_dispatch:
+    inputs:
+      ref:
+        description: "Upstream mkaflowski/PPSSPP-Duo tag or branch"
+        required: false
+        default: "duo-v0.14.0"
+  push:
+    tags:
+      - "ppsspp-duo-*"
+
+permissions:
+  contents: write
+
+jobs:
+  build-ppsspp-duo:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - name: Checkout Strata patch repo
+        uses: actions/checkout@v4
+
+      - name: Set up JDK 17
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: "17"
+
+      - name: Set up Android SDK & NDK
+        uses: android-actions/setup-android@v3
+
+      - name: Clone upstream mkaflowski/PPSSPP-Duo
+        run: |
+          REF="${{ github.event.inputs.ref || 'duo-v0.14.0' }}"
+          git clone --depth 1 --branch "$REF" --recurse-submodules --shallow-submodules https://github.com/mkaflowski/PPSSPP-Duo.git ppsspp-duo
+
+      - name: Apply Strata Thor patches (excludeFromRecents + ThorBridge hook)
+        run: python3 scripts/patch_ppsspp_duo.py ppsspp-duo
+
+      - name: Build arm64-v8a APK
+        working-directory: ppsspp-duo/android
+        run: ./gradlew assembleNormalDebug --no-daemon
+
+      - name: Collect APK & generate OTA manifest
+        run: |
+          mkdir -p dist
+          APK=$(find ppsspp-duo/android/build/outputs/apk -name "*.apk" | head -n 1)
+          cp "$APK" dist/ppsspp-duo-strata-arm64.apk
+          SHA=$(sha256sum dist/ppsspp-duo-strata-arm64.apk | awk '{print $1}')
+          echo "{\"name\":\"PPSSPP Duo Strata\",\"tag\":\"${{ github.event.inputs.ref || 'duo-v0.14.0' }}\",\"sha256\":\"$SHA\"}" > dist/manifest.json
+
+      - name: Upload APK artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: ppsspp-duo-strata-arm64
+          path: dist/
